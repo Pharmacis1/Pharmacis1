@@ -1,16 +1,21 @@
-## Hi there 👋
+Привет, я Настя.
 
-<!--
-**Pharmacis1/Pharmacis1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю сайты и небольшие веб-инструменты для малого бизнеса и повседневных рабочих задач. Мне нравится собирать вещи, которыми удобно пользоваться каждый день: калькуляторы вместо таблиц в Excel, простые админки, связки сайта с Telegram-ботами, расширения для браузера и панели управления.
 
-Here are some ideas to get you started:
+### Что уже делала
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Коммерческий проект:
+- [Багетная мастерская «Багет ДВ»](https://bagetdv.ru/) - сайт на Next.js с виртуальной примеркой рамы, калькулятором стоимости, галереей и админкой для редактирования каталога и контактов.
+
+Обзорные проекты и инструменты:
+- [Сайт и Telegram-бот для сообщества](https://github.com/Pharmacis1/arahnius-clan-showcase) - авторизация на сайте через Telegram, внесение данных через бота и синхронизация с сайтом ([демо](https://arahniuspw.net-forge.ru/)).
+- [Рабочие инструменты для автоматизации](https://github.com/Pharmacis1/work-tools-showcase) - расширение для Chrome (поиск инцидентов, трекер посылок, доработки рабочих систем) и веб-панель управления экранами Hisense по ADB.
+- [Редактор медиа на базе FFmpeg](https://github.com/Pharmacis1/FFmpeg-Studio) - веб-инструмент для сжатия, конвертации, нарезки и разделения видео под видеостены.
+- Приложения для изучения языков: [армянский](https://github.com/Pharmacis1/Armenian_app) и [английский в формате RPG](https://github.com/Pharmacis1/english_app).
+- [Адвент-календарь в стиле терминала](http://advent.net-forge.ru) - небольшой интерактивный проект.
+
+### С чем работаю
+JavaScript, TypeScript, Next.js, Node.js, Python, Telegram Bot API, расширения для Chrome, Docker, настройка VPS и доменов.
+
+### Связаться со мной
+Telegram: [@volchw](https://t.me/volchw)
