@@ -13,7 +13,7 @@
 - [Рабочие инструменты для автоматизации](https://github.com/Pharmacis1/work-tools-showcase) - расширение для Chrome (поиск инцидентов, трекер посылок, доработки рабочих систем) и веб-панель управления экранами Hisense по ADB.
 - [Редактор медиа на базе FFmpeg](https://github.com/Pharmacis1/FFmpeg-Studio) - веб-инструмент для сжатия, конвертации, нарезки и разделения видео под видеостены.
 - Приложения для изучения языков: [армянский](https://github.com/Pharmacis1/Armenian_app) и [английский в формате RPG](https://github.com/Pharmacis1/english_app).
-- [Адвент-календарь в стиле терминала](http://advent.net-forge.ru) - небольшой интерактивный проект.
+- [Адвент-календарь в стиле терминала](https://github.com/Pharmacis1/normandy-advent-showcase) - интерактивный веб-проект на 31 день с квизами, мини-играми и сохранением прогресса ([демо](http://advent.net-forge.ru)).
 
 ### С чем работаю
 JavaScript, TypeScript, Next.js, Node.js, Python, Telegram Bot API, расширения для Chrome, Docker, настройка VPS и доменов.
