@@ -26,4 +26,4 @@ JavaScript, TypeScript, Next.js, Node.js, Python, Telegram Bot API, расшир
 ### Связаться со мной
 Портфолио: [net-forge.ru](https://net-forge.ru/)
 
-Telegram: [@volchw](https://t.me/volchw)
+Telegram: [@an_stelmakh](https://t.me/an_stelmakh)
